@@ -50,3 +50,7 @@ Solver: `wls2` from [WynandVStaden/covering-design-records](https://github.com/W
 - C(36,22,5): `NOWEIGHT=1`, tenure 7, noise 0.05, seeds 1–4; all seeds reached 36 blocks.
 - C(39,17,4): weighted `wls2` seed 314 reached 70 blocks in 9.7 seconds. Six additional 180-second runs at 69 blocks all stalled at two uncovered 4-subsets, so 69 remains open.
 - C(65,10,3): weighted `wls2` seeds 1–4 reached 437; `NOWEIGHT=1` continuation with tenure 2 reached 435. Focused reseeding around a one-triple-defect 434-block partial state produced valid 434-block covers in three independent runs. The retained certificate is the first of those runs.
+
+## License
+
+Source code and documentation in this repository are licensed under the MIT License. The covering-design certificate data files under `results/` are dedicated to the public domain under CC0 1.0 Universal. See `LICENSE`.
