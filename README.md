@@ -42,6 +42,12 @@ bfd83e42c3bc80a644716c517706b363c876de2938e3af8eceb75e15032b373e  results/31.17.
 cb7151615fd2e7fe86f357bdbe7eac866d8c7da234879d665e5174e6a536be38  results/65.10.3.txt
 ```
 
+## Structural notes
+
+C(36,22,5) is unusually symmetric. Four independent 36-block solutions found during the search have the same colored incidence-graph canonical certificate, so they are mutually isomorphic. The color-preserving automorphism group has order 2,654,208 = 2^15 * 3^4 and is transitive on both points and blocks. The design is also self-dual; when point/block colors are removed, the full incidence automorphism group has order 5,308,416 and one orbit on all 72 incidence vertices.
+
+In this C(36,22,5) construction, each block intersects the other blocks in 12, 15, or 18 points, with respective counts 24, 8, and 3. Point-pair replication has the same distribution. Perturbed states near the original 38-block construction repeatedly fell back into the same highly symmetric 36-block structure during local search.
+
 ## Search provenance
 
 Solver: `wls2` from [WynandVStaden/covering-design-records](https://github.com/WynandVStaden/covering-design-records), commit `9919be78ad91009d75e3f4af10c1e3c9117240ee` (MIT license), with a local patch that saves improving partial states and randomizes deletion among the five cheapest blocks during shrink mode.
