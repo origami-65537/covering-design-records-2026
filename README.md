@@ -6,7 +6,7 @@ Verified ordinary covering design record candidates found on 2026-11-29 with dec
 |---|---:|---:|---:|---:|---|
 | C(31,17,6) | 131 | **130** | 97 | 97 | `results/31.17.6.txt` |
 | C(36,22,5) | 38 | **36** | 20 | 26 | `results/36.22.5.txt` |
-| C(39,17,4) | 71 | **70** | 44 | 51 | `results/39.17.4.txt` |
+| C(39,17,4) | 71 | **69** | 44 | 51 | `results/39.17.4.txt` |
 | C(65,10,3) | 441 | **434** | 371 | 384 | `results/65.10.3.txt` |
 
 The previous live-table and repository lower-bound values were checked against `coveringrepository.com` on 2026-11-29. The La Jolla final archive is Zenodo v1.2.1, record `24119701` (published 2026-11-10).
@@ -29,7 +29,7 @@ Expected output:
 ```text
 C(31,17,6) with 130 blocks: VALID
 C(36,22,5) with 36 blocks: VALID
-C(39,17,4) with 70 blocks: VALID
+C(39,17,4) with 69 blocks: VALID
 C(65,10,3) with 434 blocks: VALID
 ```
 
@@ -38,7 +38,7 @@ SHA-256:
 ```text
 bfd83e42c3bc80a644716c517706b363c876de2938e3af8eceb75e15032b373e  results/31.17.6.txt
 56078592ba76c2cf0ec16890b4f27486411dc06735f1a28122738fc1d0cd9c4f  results/36.22.5.txt
-5425494e39f0e1fcf76b9c4a283c5beab7d84706ed7ccb297e1388059832ed0b  results/39.17.4.txt
+31ed3d5e225246aaac91c7a29125b5588edb46446dc57536aa3c1edb8cd41c9b  results/39.17.4.txt
 cb7151615fd2e7fe86f357bdbe7eac866d8c7da234879d665e5174e6a536be38  results/65.10.3.txt
 ```
 
@@ -48,7 +48,7 @@ Solver: `wls2` from [WynandVStaden/covering-design-records](https://github.com/W
 
 - C(31,17,6): weighted `wls2` seed 303 first reached a 130-block state with two uncovered 6-subsets; a fresh reseed initialized from that state reached a full 130-block cover in 16.4 seconds.
 - C(36,22,5): `NOWEIGHT=1`, tenure 7, noise 0.05, seeds 1–4; all seeds reached 36 blocks.
-- C(39,17,4): weighted `wls2` seed 314 reached 70 blocks in 9.7 seconds. Six additional 180-second runs at 69 blocks all stalled at two uncovered 4-subsets, so 69 remains open.
+- C(39,17,4): weighted `wls2` seed 314 first reached 70 blocks in 9.7 seconds. A focused 30-minute batch initialized from that 70-block cover then reached a full 69-block cover: seed 1004, tenure 3, noise 0.12, shrink target 69. Earlier 180-second runs at 69 blocks repeatedly stalled at one or two uncovered 4-subsets.
 - C(65,10,3): weighted `wls2` seeds 1–4 reached 437; `NOWEIGHT=1` continuation with tenure 2 reached 435. Focused reseeding around a one-triple-defect 434-block partial state produced valid 434-block covers in three independent runs. The retained certificate is the first of those runs.
 
 ## License
