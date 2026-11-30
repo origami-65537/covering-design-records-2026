@@ -2,14 +2,14 @@
 
 Verified ordinary covering design record candidates found on 2026-11-29 with decremental weighted/tabu local search.
 
-| design | previous live table | this construction | repository lower bound | certificate |
-|---|---:|---:|---:|---|
-| C(31,17,6) | 131 | **130** | 97 | `results/31.17.6.txt` |
-| C(36,22,5) | 38 | **36** | 20 | `results/36.22.5.txt` |
-| C(39,17,4) | 71 | **70** | 51 | `results/39.17.4.txt` |
-| C(65,10,3) | 441 | **434** | 371 | `results/65.10.3.txt` |
+| design | previous live table | this construction | Schönheim lower bound | repository lower bound | certificate |
+|---|---:|---:|---:|---:|---|
+| C(31,17,6) | 131 | **130** | 97 | 97 | `results/31.17.6.txt` |
+| C(36,22,5) | 38 | **36** | 20 | 26 | `results/36.22.5.txt` |
+| C(39,17,4) | 71 | **70** | 44 | 51 | `results/39.17.4.txt` |
+| C(65,10,3) | 441 | **434** | 371 | 384 | `results/65.10.3.txt` |
 
-The previous live-table and lower-bound values were checked against `coveringrepository.com` on 2026-11-29. The La Jolla final archive is Zenodo v1.2.1, record `24119701` (published 2026-11-10).
+The previous live-table and repository lower-bound values were checked against `coveringrepository.com` on 2026-11-29. The La Jolla final archive is Zenodo v1.2.1, record `24119701` (published 2026-11-10).
 
 ## Certificate format
 
